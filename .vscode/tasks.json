@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Starknet Foundry Tests",
+      "type": "shell",
+      "command": "snforge test",
+      "options": {
+        "cwd": "${workspaceFolder}\\src\\contracts"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Start Cairo Coder MCP",
+      "type": "shell",
+      "command": "npm run start",
+      "options": {
+        "cwd": "${env:CAIRO_CODER_MCP_PATH}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
